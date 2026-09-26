@@ -20,8 +20,8 @@ const LinksPage = () => {
             </div>
             <div className='flex flex-col gap-6'>
               <button className='flex rounded-lg border border-pri text-pri h-14 justify-center items-center hover:bg-pri/20 cursor-pointer'>
-                <FaPlus className='w-2 h-2 font-normal' />
-                <span className='t text-[16px] font-semibold'>{' '}Add new link</span>
+                <FaPlus className='w-2 h-2 font-normal' /> {' '}
+                <span className='t text-[16px] font-semibold'>Add new link</span>
               </button>
               {/* <div className='p-4 rounded-xl flex flex-col bg-light gap-6 items-center'>
                 <div className='relative w-31 h-20 md:w-62.5 md:h-40'>

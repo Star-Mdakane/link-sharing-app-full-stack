@@ -11,7 +11,7 @@ const LinksForm = () => {
 
     const Icon = selected.icon
     return (
-        <div className='w-full h-auto rounded-t-xl flex flex-col gap-6 overflow-y-auto scrollbar-none'>
+        <div className='w-full h-auto max-h-140 rounded-t-xl flex flex-col gap-6 overflow-y-auto scrollbar-none'>
             <div className="rounded-xl bg-light flex flex-col gap-4 p-4 md:p-6">
                 <div className='flex items-center justify-between'>
                     <div className='flex items-center gap-2 text-text t text-[16px] font-bold'>
@@ -20,9 +20,9 @@ const LinksForm = () => {
                     </div>
                     <p className='text-text t text-[16px]'>Remove</p>
                 </div>
-                <div className='flex flex-col'>
+                <div className='flex flex-col gap-4'>
                     {/* Platgforms */}
-                    <div>
+                    <div className='flex flex-col gap-2'>
                         <label htmlFor="platform">Platform</label>
                         <div className={`w-full relative`}>
                             <button type="button"
@@ -66,15 +66,14 @@ const LinksForm = () => {
                         </div>
                     </div>
                     {/* Link */}
-                    <div>
-                        <label htmlFor="link">
+                    <div className=''>
+                        <label htmlFor="link" className='flex flex-col gap-2'>
                             <span>Link</span>
                             <div className='w-fullmin-w-0 h-14 p-4 gap-4 flex items-center rounded-lg border-2 border-border text-text focus-within:shadow-main focus-within:border-pri'>
                                 <FaLink className='w-4 h-4' />
                                 <input type="url" name="" id="" className=" focus-within:outline-none flex-1 min-w-0" />
                             </div>
                         </label>
-
                     </div>
                 </div>
 
