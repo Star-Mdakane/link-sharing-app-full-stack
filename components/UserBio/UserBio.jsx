@@ -15,6 +15,7 @@ const UserBio = () => {
                 <Image
                     src={'/anon.png'}
                     alt={"bio"}
+                    size="96px"
                     fill
                     loading='eager'
                     onLoad={() => setLoaded(true)}

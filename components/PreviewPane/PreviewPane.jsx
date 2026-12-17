@@ -4,7 +4,7 @@ import UserBio from '../UserBio/UserBio'
 
 const PreviewPane = () => {
     return (
-        <div className='w-59 flex flex-col gap-14 items-center'
+        <div className='w-59 flex flex-col gap-14 items-center bg-white'
         >
             <UserBio />
             <PreviewList />
