@@ -29,7 +29,6 @@ const PreviewList = () => {
                 <FaArrowRight className='text-white w-5' />
             </button>
 
-
         </div>
     )
 }
