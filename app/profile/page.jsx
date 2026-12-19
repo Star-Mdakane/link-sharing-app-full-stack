@@ -11,8 +11,8 @@ const ProfilePage = () => {
             <Header />
             <div className='flex flex-1 w-93.75 md:w-full h-auto max-h-235 md:max-h-222  md:rounded-xl md:mb-6 gap-6 overflow-hidden'>
                 <PreviewPanel />
-                <div id='profile' className='md:w-full bg-white w-86 rounded-xl max-w-202 mx-auto lg:ml-auto lg:mx-0 flex flex-col'>
-                    <div className='flex-1 flex flex-col gap-10 p-6'>
+                <div id='profile' className='md:w-full bg-white w-86 rounded-xl max-w-202 mx-auto lg:ml-auto lg:mx-0 flex flex-col p-6 pb-0'>
+                    <div className='flex-1 flex flex-col gap-10  overflow-y-auto scrollbar-none overflow-hidden'>
                         <div>
                             <h2 className='t text-[24px] md:text-[32px] text-text-sec font-semibold'>
                                 Profile Details
@@ -22,7 +22,7 @@ const ProfilePage = () => {
                             </p>
                         </div>
                         <div className='flex flex-col gap-6'>
-                            <div id="p-pic" className='p-6 grid md:grid-cols-[232px_1fr] gap-4 bg-light'>
+                            <div id="p-pic" className='p-6 grid md:grid-cols-[232px_1fr] gap-4 bg-light rounded-xl'>
                                 <p className='t text-[16px] text-text flex items-center'>
                                     Profile picture
                                 </p>
@@ -37,7 +37,7 @@ const ProfilePage = () => {
                                 </div>
 
                             </div>
-                            <div id="p-details" className='p-6 flex flex-col bg-light gap-2'>
+                            <div id="p-details" className='p-6 flex flex-col bg-light gap-2 rounded-xl'>
                                 <label htmlFor='name' className='grid md:grid-cols-[232px_1fr] text-[16px] t text-text-sec gap-2 md:gap-4 items-center'>
                                     <span className='md:text-text t text-[12px] md:text-[16px]'>First name*</span>
                                     <input type="text" name="" id="name" placeholder='Ben' className='h-14 bg-white rounded-lg p-4 border border-[#D9D9D9] focus-within:outline-none' />
