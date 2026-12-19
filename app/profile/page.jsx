@@ -1,7 +1,6 @@
 import ButtonContainer from '@/components/ButtonContainer/ButtonContainer'
 import Header from '@/components/Header/Header'
 import PreviewPanel from '@/components/PreviewPanel/PreviewPanel'
-import Link from 'next/link'
 import React from 'react'
 import Pic from "@/public/images/icon-upload-image.svg"
 
@@ -11,8 +10,8 @@ const ProfilePage = () => {
             <Header />
             <div className='flex flex-1 w-93.75 md:w-full h-auto max-h-235 md:max-h-222  md:rounded-xl md:mb-6 gap-6 overflow-hidden'>
                 <PreviewPanel />
-                <div id='profile' className='md:w-full bg-white w-86 rounded-xl max-w-202 mx-auto lg:ml-auto lg:mx-0 flex flex-col p-6 pb-0'>
-                    <div className='flex-1 flex flex-col gap-10  overflow-y-auto scrollbar-none overflow-hidden'>
+                <div id='profile' className='md:w-full bg-white w-86 rounded-xl max-w-202 mx-auto lg:ml-auto lg:mx-0 flex flex-col'>
+                    <div className='flex-1 flex flex-col gap-10  overflow-y-auto scrollbar-none overflow-hidden p-6'>
                         <div>
                             <h2 className='t text-[24px] md:text-[32px] text-text-sec font-semibold'>
                                 Profile Details
