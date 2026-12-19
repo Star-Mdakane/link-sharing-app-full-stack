@@ -19,7 +19,7 @@ const PreviewPage = () => {
                     </button>
                 </div>
                 <div className='w-full h-full flex justify-center'>
-                    <div className='z-40 bg-white py-14 px-12 w-59 md:w-87.5 h-fit min-h-120 md:min-h-144 md:rounded-3xl grid place-content-center md:shadow-[0px_0px_32px_0px_rgba(0,0,0,0.10)]'>
+                    <div className='z-40 md:bg-white py-14 px-12 w-59 md:w-87.5 h-fit min-h-120 md:min-h-144 md:rounded-3xl grid place-content-center md:shadow-[0px_0px_32px_0px_rgba(0,0,0,0.10)]'>
                         <PreviewPane />
                     </div>
                 </div>
