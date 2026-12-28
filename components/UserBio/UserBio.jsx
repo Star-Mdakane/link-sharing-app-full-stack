@@ -2,6 +2,7 @@
 
 import Image from 'next/image'
 import React, { useState } from 'react'
+import Anon from '@/public/anon.png'
 
 const UserBio = () => {
 
@@ -12,7 +13,7 @@ const UserBio = () => {
                 {!loaded && (
                     <div className="absolute inset-0 animate-pulse bg-gray-400" />
                 )}
-                <Image
+                {/* <Image
                     src={'/anon.png'}
                     alt={"bio"}
                     size="96px"
@@ -21,7 +22,7 @@ const UserBio = () => {
                     onLoad={() => setLoaded(true)}
                     className={`object-cover transition-opacity duration-500 ${loaded ? 'opacity-100' : 'opacity-0'
                         }`}
-                />
+                /> */}
             </div>
             <div className='w-full flex flex-col gap-2 items-center'>
                 <p className='t text-[18px] font-semibold text-text-sec'>
