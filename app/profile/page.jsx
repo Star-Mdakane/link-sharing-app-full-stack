@@ -10,7 +10,7 @@ import Image from 'next/image'
 
 const ProfilePage = () => {
 
-    const { register, formState: { errors }, control, handleSubmit, watch } = useForm({
+    const { register, formState: { errors }, control, handleSubmit } = useForm({
         defaultValues: {
 
             image: null,

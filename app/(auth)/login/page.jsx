@@ -1,3 +1,5 @@
+'use client'
+
 import LoginForm from '@/components/LoginFrom/LoginForm'
 import Image from 'next/image'
 
