@@ -58,7 +58,7 @@ const LinksPage = () => {
                 <LinksForm fields={fields} remove={remove} onSubmit={methods.handleSubmit(onSubmit)} />
               </div>
             </div>
-            <ButtonContainer />
+            <ButtonContainer from={'links'} />
           </div>
         </FormProvider>
       </div>
